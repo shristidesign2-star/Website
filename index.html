@@ -254,7 +254,10 @@ section:not(.hero){padding:82px 0;border-bottom:1px solid var(--line)}
 .teamGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
 .person{border-bottom:1px solid var(--line);padding-bottom:16px}
 .personPhoto{aspect-ratio:1;background:#e3e8dd;overflow:hidden}
-.personPhoto img{width:100%;height:100%;object-fit:contain;object-position:center}
+.personPhoto img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
+/* Equal-sized portrait frames, with individual crop adjustments to remove source padding. */
+.personPhoto img[alt="Dr. Sarmila Mazumder"],.personPhoto img[alt="Dr. Vinod Kumar Anand"]{transform:scale(1.1);transform-origin:center}
+.personPhoto img[alt="Dr. Pranay Vats"]{transform:scale(1.32);transform-origin:50% 25%;object-position:center 30%}
 .personInfo{padding-top:15px}.personInfo h3{font-size:24px}.role{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-top:7px}
 .coordinationTeam{margin-top:42px;padding-top:28px;border-top:1px solid var(--line);scroll-margin-top:12px}
 .coordinationHeading{font-size:clamp(26px,3vw,36px);margin-bottom:22px}
